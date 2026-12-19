@@ -1,0 +1,51 @@
+question,type,answer,rank,retrieval_hit,answer_correct
+What is the difference between plaintext and ciphertext?,answerable,"Plaintext is the original, readable message (also called cleartext). Ciphertext is the result after encryption—a disguised, unreadable version of that message.",1,True,True
+"In which civilization ,the roots of cryptography is found?",answerable,The roots of cryptography are found in the Roman and Egyptian civilizations.,,False,False
+What is the Caesar cipher?,answerable,"The Caesar cipher is a simple shift (substitution) cipher that encrypts a message by moving each letter forward by a fixed number of positions—commonly three—and decrypts it by shifting the letters back by the same amount. It is named after Julius Caesar, who used a three‑letter shift for his military communications.",1,True,True
+What are the main goals of cryptography?,answerable,The primary goal of cryptography is to secure important data—whether stored on a hard disk or transmitted over an insecure medium (typically a computer network).,1,True,False
+What does the data integrity service ensure?,answerable,The integrity service assures the receiver that the received message has not been altered in any way from the original.,1,True,True
+What is non-repudiation?,answerable,Non-repudiation is a mechanism that proves the sender actually sent the message.,1,True,False
+What are the types of cryptography?,answerable,"The document lists two main types of cryptography:
+
+- **Symmetric Key Cryptography**  
+- **Asymmetric (Public‑Key) Cryptography**",1,True,False
+What are the characteristics of microwave propagation?,answerable,"The documents list several key characteristics of microwave propagation:
+
+- **Line‑of‑sight** – the transmitting and receiving antennas must see each other; short towers cannot communicate over long distances because the Earth’s curvature and obstacles block the signal.  
+- **Tall towers or repeaters** – long‑distance links often require very tall towers or intermediate repeaters to maintain line‑of‑sight.  
+- **Unidirectional, narrowly focused beams** – microwave antennas must be aligned, allowing the signal to be directed in a narrow path.  
+- **Poor wall penetration** – very high‑frequency microwaves cannot pass through walls, which can be a disadvantage for indoor receivers.  
+- **Very wide frequency band** – the microwave band spans up to about 299 GHz, permitting wide sub‑bands and high data‑rate transmission.  
+- **Regulatory restrictions** – use of certain portions of the microwave spectrum requires permission from authorities.",1,True,True
+Do microwaves need permission from authorities to use some frequency bands?,answerable,Yes. Certain portions of the microwave band require permission from authorities.,1,True,True
+What are the applications of radio waves?,answerable,"The applications of radio waves include multicasting such as AM and FM radio, television, maritime radio, cordless phones, and paging.",2,True,True
+How wide is the microwave band?,answerable,The microwave band is relatively wide—about 299 GHz.,1,True,True
+What are the two main categories of transmission media?,answerable,"The two main categories are **guided media** (e.g., twisted‑pair, coaxial, and fiber‑optic cables) and **unguided (free‑space) media** (e.g., radio waves, microwaves).",1,True,True
+Why do microwave towers have to be in direct sight of each other?,answerable,"Microwave signals travel in straight, line‑of‑sight paths and cannot bend around the Earth’s curvature or obstacles. Therefore the transmitting and receiving antennas must be able to see each other directly; otherwise the signal is blocked. This requirement forces microwave towers to be tall enough (or close enough) to maintain an unobstructed view.",1,True,True
+Who used to communicate by messages writeenin hieroglyph?,answerable,The Egyptians used to communicate by messages written in hieroglyph.,,False,False
+How can one signal reach many receivers at once?,answerable,"One signal can reach many receivers because radio waves are broadcast omnidirectionally through free space; the transmitted signal radiates in all directions, so any device with a suitable receiver can pick it up.",4,True,True
+What is the difference between symmetric and asymmetric key cryptography?,answerable,"Symmetric key cryptography uses a single, shared secret key that both the sender and receiver use to encrypt and decrypt messages.  
+Asymmetric key cryptography uses two separate keys: a public key to encrypt the message and a private key to decrypt it.",2,True,True
+Compare radio waves and microwaves.,answerable,"**Radio Waves**  
+- **Frequency range:** 3 kHz – 1 GHz.  
+- **Propagation:** Mostly omnidirectional; an antenna radiates in all directions, so sender and receiver do **not** need to be aligned.  
+- **Penetration:** Can pass through walls and travel long distances, making them suitable for indoor reception (e.g., AM radio) and long‑distance broadcasting.  
+- **Interference:** More prone to interference from other antennas using the same band.  
+- **Data rate:** Narrow sub‑bands → relatively low data rates.  
+- **Typical uses:** Multicasting such as AM/FM radio, TV, maritime radio, cordless phones, paging.
+
+**Microwaves**  
+- **Frequency range:** 1 GHz – 300 GHz.  
+- **Propagation:** Unidirectional; antennas must be **aligned** so the beam is narrowly focused.  
+- **Line‑of‑sight:** Requires a clear, straight path; towers must be tall or use repeaters for long distances.  
+- **Penetration:** Very high‑frequency microwaves **cannot** penetrate walls, limiting indoor reception.  
+- **Data rate:** Very wide band (≈299 GHz) allows wide sub‑bands and high data rates.  
+- **Regulation:** Some portions need governmental permission.  
+- **Typical uses:** Point‑to‑point links, satellite communication, high‑speed data links.
+
+**Comparison Summary**  
+- Radio waves are low‑frequency, omnidirectional, wall‑penetrating, and suited for broadcast to many receivers but offer lower data rates.  
+- Microwaves are high‑frequency, highly directional, require line‑of‑sight and antenna alignment, cannot penetrate walls, but provide much higher data rates and are used for focused, point‑to‑point communications.",1,True,True
+Who is the Prime Minister of India?,out_of_scope,I couldn't find this in the provided documents.,,,True
+What is the TCP three-way handshake?,out_of_scope,I couldn't find this in the provided documents.,,,True
+What are the passing marks for the semester exam?,out_of_scope,I couldn't find this in the provided documents.,,,True

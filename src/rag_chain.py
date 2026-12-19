@@ -16,6 +16,22 @@ vectorstore=Chroma(persist_directory=str(DB_DIR),embedding_function=embeddings)
 retriever=vectorstore.as_retriever(search_kwargs={"k":4})
 
 llm=ChatGroq(model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"), temperature=0)
+# def get_llm():
+#     provider = os.getenv("LLM_PROVIDER", "groq")
+#     if provider == "ollama":
+#         from langchain_ollama import ChatOllama
+#         return ChatOllama(
+#             model=os.getenv("OLLAMA_MODEL", "llama3.2:1b"),
+#             temperature=0,
+#             num_ctx=4096,   # room for 4 chunks plus the question
+#         )
+#     from langchain_groq import ChatGroq
+#     return ChatGroq(
+#         model=os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile"),
+#         temperature=0,
+#     )
+
+# llm = get_llm()
 
 prompt = ChatPromptTemplate.from_messages([
     ("system",

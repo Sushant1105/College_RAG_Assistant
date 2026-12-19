@@ -1,0 +1,255 @@
+
+[
+  {
+    "question": "What is cryptography?",
+    "type": "answerable",
+    "expected": "Cryptography is the science of using mathematics to encrypt and decrypt data. It is also the art and science of keeping messages secure.",
+    "key_phrases": ["encrypt and decrypt data", "keeping messages secure"]
+  },
+  {
+    "question": "What is the difference between plaintext and ciphertext?",
+    "type": "answerable",
+    "expected": "Plaintext, also called cleartext, is the original readable message. Ciphertext is the encrypted message.",
+    "key_phrases": ["plaintext (sometimes called cleartext)", "An encrypted message is ciphertext"]
+  },
+  {
+    "question": "What is encryption and decryption?",
+    "type": "answerable",
+    "expected": "Encryption is the process of disguising a message to hide its substance. Decryption is the process of turning ciphertext back into plaintext.",
+    "key_phrases": ["process of disguising a message", "turning ciphertext back into plaintext"]
+  },
+  {
+    "question": "What is a cipher?",
+    "type": "answerable",
+    "expected": "A cipher is an algorithm for performing encryption or decryption using a series of well-defined steps.",
+    "key_phrases": ["algorithm for performing encryption or decryption", "series of well-defined steps"]
+  },
+  {
+    "question": "What are the components of a basic cryptosystem?",
+    "type": "answerable",
+    "expected": "The components are plaintext, encryption algorithm, ciphertext, decryption algorithm, encryption key and decryption key.",
+    "key_phrases": ["Plaintext", "Encryption Algorithm", "Decryption Key"]
+  },
+  {
+    "question": "What is the difference between cryptography and cryptanalysis?",
+    "type": "answerable",
+    "expected": "Cryptography is the science of securing data, whereas cryptanalysis is the science of analyzing and breaking secure communication.",
+    "key_phrases": ["science of securing data", "science of analyzing and breaking secure communication"]
+  },
+  {
+    "question": "What is cryptology?",
+    "type": "answerable",
+    "expected": "Cryptology embraces both cryptography and cryptanalysis.",
+    "key_phrases": ["Cryptology embraces both cryptography and cryptanalysis"]
+  },
+  {
+    "question": "In which civilizations are the roots of cryptography found?",
+    "type": "answerable",
+    "expected": "The roots of cryptography are found in Roman and Egyptian civilizations.",
+    "key_phrases": ["Roman and Egyptian civilizations"]
+  },
+  {
+    "question": "Who used hieroglyphs to communicate secret messages and approximately when?",
+    "type": "answerable",
+    "expected": "The Egyptians used messages written in hieroglyph approximately 4000 years ago.",
+    "key_phrases": ["4000 years ago", "Egyptians used to communicate by messages written in hieroglyph"]
+  },
+  {
+    "question": "What is the Caesar cipher?",
+    "type": "answerable",
+    "expected": "The Caesar cipher is a shift cipher that encrypts a message by shifting its letters by an agreed number. Julius Caesar used a shift of three to protect military messages.",
+    "key_phrases": ["shifting the letters of a message", "shift of three"]
+  },
+  {
+    "question": "What is the Kamasutra cipher and what was its purpose?",
+    "type": "answerable",
+    "expected": "The Kamasutra cipher is one of the earliest known substitution methods. Described in the Kamasutra around 400 BC, it was intended to teach women how to hide secret messages from prying eyes.",
+    "key_phrases": ["earliest known substitution", "around 400 BC", "hide secret messages"]
+  },
+  {
+    "question": "What is the primary goal of cryptography?",
+    "type": "answerable",
+    "expected": "The primary goal of cryptography is to secure important data stored on a hard disk or passing through an insecure medium, usually a computer network.",
+    "key_phrases": ["primary goal of cryptography", "secure important data"]
+  },
+  {
+    "question": "What services can cryptography provide?",
+    "type": "answerable",
+    "expected": "Cryptography can provide confidentiality, integrity, authentication and non-repudiation.",
+    "key_phrases": ["Confidentiality", "Integrity", "Authentication", "Non-repudiation"]
+  },
+  {
+    "question": "What is confidentiality in cryptography?",
+    "type": "answerable",
+    "expected": "Confidentiality ensures that no one except the intended receiver can read a message. Data is kept secret from people without proper credentials, even when it travels through an insecure medium.",
+    "key_phrases": ["no one can read the message except the intended receiver", "proper credentials"]
+  },
+  {
+    "question": "What is integrity in cryptography?",
+    "type": "answerable",
+    "expected": "Integrity assures the receiver that the received message has not been altered in any way from the original.",
+    "key_phrases": ["received message has not been altered"]
+  },
+  {
+    "question": "What is non-repudiation?",
+    "type": "answerable",
+    "expected": "Non-repudiation is a mechanism to prove that the sender really sent a particular message.",
+    "key_phrases": ["prove that the sender really sent this message"]
+  },
+  {
+    "question": "What are the types of cryptography?",
+    "type": "answerable",
+    "expected": "The three types listed are symmetric key cryptography, asymmetric key cryptography and hash functions.",
+    "key_phrases": ["Symmetric Key Cryptography", "Asymmetric Key Cryptography", "Hash Functions"]
+  },
+  {
+    "question": "What is symmetric key cryptography?",
+    "type": "answerable",
+    "expected": "Symmetric key cryptography, also known as secret key or conventional cryptography, is an encryption system in which the sender and receiver share a single common key to encrypt and decrypt a message.",
+    "key_phrases": ["single, common key", "encrypt and decrypt the message"]
+  },
+  {
+    "question": "What is the main drawback of symmetric key cryptography?",
+    "type": "answerable",
+    "expected": "Its main drawback is that both parties must exchange the key securely and keep it secure. If the key is intercepted or compromised, the communication can be decoded.",
+    "key_phrases": ["exchange the key in a secure way", "keep it secure"]
+  },
+  {
+    "question": "What is asymmetric key cryptography?",
+    "type": "answerable",
+    "expected": "Asymmetric cryptography, also known as public-key cryptography, requires two separate keys: a public key and a private key.",
+    "key_phrases": ["two separate keys", "private and one of which is public"]
+  },
+  {
+    "question": "In public key cryptography, which key encrypts and which key decrypts?",
+    "type": "answerable",
+    "expected": "The public key is used to encrypt the message and the private key is used to decrypt it.",
+    "key_phrases": ["public key is used to encrypt", "private one is used to decrypt"]
+  },
+  {
+    "question": "Who officially invented public key cryptography and when?",
+    "type": "answerable",
+    "expected": "Public key cryptography was officially invented by Whitfield Diffie and Martin Hellman in 1975. The basic technique had previously been discovered by Clifford Cocks in 1973.",
+    "key_phrases": ["Whitfield Diffie and Martin Hellman in 1975", "Clifford Cocks"]
+  },
+  {
+    "question": "What are the properties of an ideal cryptographic hash function?",
+    "type": "answerable",
+    "expected": "It should be easy to compute a hash for any message, infeasible to generate a message with a given hash, infeasible to modify a message without changing its hash, and infeasible to find two different messages with the same hash.",
+    "key_phrases": ["easy to compute the hash value", "infeasible to generate a message", "two different messages with the same hash"]
+  },
+  {
+    "question": "What is a cryptographic hash function?",
+    "type": "answerable",
+    "expected": "A cryptographic hash function takes an arbitrary block of data and returns a fixed-size bit string called a cryptographic hash value or message digest. Changes to the data will, with very high probability, change the hash value.",
+    "key_phrases": ["arbitrary block of data", "fixed-size", "message digest"]
+  },
+  {
+    "question": "What is a transmission medium?",
+    "type": "answerable",
+    "expected": "A transmission medium is anything that can carry information from a source to a destination. In data communications, it is usually free space, metallic cable or fiber-optic cable.",
+    "key_phrases": ["carry information from a source to a destination", "free space, metallic cable, or fiber-optic cable"]
+  },
+  {
+    "question": "What is the difference between guided and unguided media?",
+    "type": "answerable",
+    "expected": "Guided media provide a physical conduit from one device to another and include twisted-pair, coaxial and fiber-optic cables. Unguided media transport electromagnetic waves without a physical conductor and are used for wireless communication.",
+    "key_phrases": ["provide a conduit from one device to another", "without using a physical conductor"]
+  },
+  {
+    "question": "Why are the two wires in a twisted-pair cable twisted?",
+    "type": "answerable",
+    "expected": "Twisting makes it probable that both wires are equally affected by external noise or crosstalk. Since the receiver calculates the difference between the two wires, unwanted signals are mostly canceled out.",
+    "key_phrases": ["equally affected by external influences", "unwanted signals are mostly canceled out"]
+  },
+  {
+    "question": "What are the applications of twisted-pair cables?",
+    "type": "answerable",
+    "expected": "Twisted-pair cables are used in telephone lines, local loops, DSL connections and local-area networks such as 10Base-T and 100Base-T.",
+    "key_phrases": ["telephone lines", "DSL lines", "local-area networks"]
+  },
+  {
+    "question": "What is a coaxial cable and how does its outer conductor help?",
+    "type": "answerable",
+    "expected": "A coaxial cable has a central core conductor enclosed in an insulating sheath and an outer metallic conductor. The outer conductor acts as a shield against noise and as the second conductor that completes the circuit.",
+    "key_phrases": ["central core conductor", "shield against noise", "second conductor"]
+  },
+  {
+    "question": "How does a fiber-optic cable transmit signals?",
+    "type": "answerable",
+    "expected": "A fiber-optic cable is made of glass or plastic and transmits signals in the form of light. A core is surrounded by cladding, and reflection guides light through the cable.",
+    "key_phrases": ["transmits signals in the form of light", "core is surrounded by a cladding", "reflection to guide light"]
+  },
+  {
+    "question": "How far can a signal travel in fiber-optic cable without regeneration?",
+    "type": "answerable",
+    "expected": "A signal can travel approximately 50 km through fiber-optic cable without requiring regeneration. Coaxial or twisted-pair cable needs repeaters every 5 km.",
+    "key_phrases": ["50 km without requiring regeneration", "repeaters every 5 km"]
+  },
+  {
+    "question": "What are the advantages of fiber-optic cable?",
+    "type": "answerable",
+    "expected": "The advantages include higher bandwidth, less signal attenuation, immunity to electromagnetic interference, resistance to corrosive materials, light weight and greater immunity to tapping.",
+    "key_phrases": ["Higher bandwidth", "Less signal attenuation", "Immunity to electromagnetic interference", "Greater immunity to tapping"]
+  },
+  {
+    "question": "What are the disadvantages of fiber-optic cable?",
+    "type": "answerable",
+    "expected": "Its disadvantages include the need for expertise in installation and maintenance, unidirectional light propagation which requires two fibers for bidirectional communication, and higher cable and interface costs.",
+    "key_phrases": ["Installation and maintenance", "Unidirectional light propagation", "relatively more expensive"]
+  },
+  {
+    "question": "In what ways can unguided signals travel from source to destination?",
+    "type": "answerable",
+    "expected": "Unguided signals can travel through ground propagation, sky propagation and line-of-sight propagation.",
+    "key_phrases": ["ground propagation", "sky propagation", "line-of-sight propagation"]
+  },
+  {
+    "question": "What are radio waves and what are their characteristics?",
+    "type": "answerable",
+    "expected": "Radio waves range from 3 kHz to 1 GHz and are mostly omnidirectional. They can travel long distances, penetrate walls at low and medium frequencies, and are susceptible to interference from other antennas using the same frequency or band.",
+    "key_phrases": ["between 3 kHz and 1 GHz", "omnidirectional", "penetrate walls"]
+  },
+  {
+    "question": "What are the characteristics of microwave propagation?",
+    "type": "answerable",
+    "expected": "Microwaves are unidirectional and require aligned antennas. Their propagation is line-of-sight, very high-frequency microwaves cannot penetrate walls, the band is relatively wide and certain portions require permission from authorities.",
+    "key_phrases": ["Microwave propagation is line-of-sight", "cannot penetrate walls", "almost 299 GHz", "requires permission from authorities"]
+  },
+  {
+    "question": "What is infrared communication and what are its limitations?",
+    "type": "answerable",
+    "expected": "Infrared waves have frequencies from 300 GHz to 400 THz and are used for short-range communication. They cannot penetrate walls, are unsuitable for long-range communication and can be affected by sunlight outdoors.",
+    "key_phrases": ["300 GHz to 400 THz", "short-range communication", "cannot penetrate walls", "sun's rays contain infrared waves"]
+  },
+  {
+    "question": "Who is the current Prime Minister of India?",
+    "type": "out_of_scope",
+    "expected": "",
+    "key_phrases": []
+  },
+  {
+    "question": "What is the key size of the Blowfish encryption algorithm?",
+    "type": "out_of_scope",
+    "expected": "",
+    "key_phrases": []
+  },
+  {
+    "question": "What are the passing marks for the semester examination?",
+    "type": "out_of_scope",
+    "expected": "",
+    "key_phrases": []
+  },
+  {
+    "question": "What is the weather forecast for tomorrow?",
+    "type": "out_of_scope",
+    "expected": "",
+    "key_phrases": []
+  },
+  {
+    "question": "Who won the latest Cricket World Cup?",
+    "type": "out_of_scope",
+    "expected": "",
+    "key_phrases": []
+  }
+]
